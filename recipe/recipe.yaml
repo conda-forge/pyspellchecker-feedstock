@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.9.1"
+  version: "0.9.2"
 
 package:
   name: pyspellchecker
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/p/pyspellchecker/pyspellchecker-${{ version }}.tar.gz
-    sha256: 786c21f082d4059b139bca922cd6db6c85c800374b904b59a8f61d75a0a62d7f
+    sha256: f5f8f920e362f165bb060b18ae08ac649e5c9a1a1b9630ce69e21af86577176c
 
 build:
   number: 0
